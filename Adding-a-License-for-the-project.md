@@ -1,0 +1,1 @@
+I think we should go MIT  - true to the original RC spirit.   Please add below any comments / objections.
