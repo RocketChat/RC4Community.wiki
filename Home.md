@@ -12,7 +12,7 @@ WE will be removing older "working pad pages" from time to time.
 
 ##  Currently hot
 
-
+* [[adding a license.txt, which one?]|]]
 
 
 
